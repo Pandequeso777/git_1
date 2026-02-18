@@ -1,4 +1,4 @@
 const nombre=()=> {
-    return "Daniela";
+    return "Pedrito";
 }
-console.log(nombre());
+console.log(nombre);
